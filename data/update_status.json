@@ -1,17 +1,19 @@
 {
-  "updated_at_cairo": "2026-11-29 23:33",
-  "data_last_date": "2026-11-26",
-  "rows": 97362,
+  "updated_at_cairo": "2026-11-30 18:41",
+  "data_last_date": "2026-11-29",
+  "rows": 97429,
   "tickers": 67,
-  "new_rows_added": 0,
+  "new_rows_added": 67,
   "tickers_history_refreshed": [],
   "tickers_without_new_data": [],
   "stale_tickers": {},
   "news_ok": false,
   "news_failed_parts": [
-    "Tone_egypt_economy"
+    "Tone_egyptian_pound",
+    "Vol_global_events",
+    "Tone_global_events"
   ],
   "news_days_repaired": 0,
-  "news_days_carried_forward": 10,
-  "news_latest_carried_forward": false
+  "news_days_carried_forward": 11,
+  "news_latest_carried_forward": true
 }
