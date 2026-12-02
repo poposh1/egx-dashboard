@@ -1,20 +1,24 @@
 {
-  "updated_at_cairo": "2026-12-01 06:24",
-  "data_last_date": "2026-11-29",
-  "rows": 97429,
+  "updated_at_cairo": "2026-12-02 14:13",
+  "data_last_date": "2026-12-01",
+  "rows": 97563,
   "tickers": 67,
-  "new_rows_added": 0,
-  "tickers_history_refreshed": [],
+  "new_rows_added": 134,
+  "tickers_history_refreshed": [
+    "CSAG.CA"
+  ],
   "tickers_without_new_data": [],
   "stale_tickers": {},
   "news_ok": false,
   "news_failed_parts": [
     "Vol_egypt_economy",
+    "Tone_egypt_economy",
+    "Vol_egyptian_pound",
     "Tone_egyptian_pound",
     "Vol_global_events",
     "Tone_global_events"
   ],
   "news_days_repaired": 0,
-  "news_days_carried_forward": 11,
+  "news_days_carried_forward": 13,
   "news_latest_carried_forward": true
 }
