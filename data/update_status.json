@@ -1,24 +1,19 @@
 {
-  "updated_at_cairo": "2026-12-02 14:13",
-  "data_last_date": "2026-12-01",
-  "rows": 97563,
+  "updated_at_cairo": "2026-12-03 18:15",
+  "data_last_date": "2026-12-02",
+  "rows": 97629,
   "tickers": 67,
-  "new_rows_added": 134,
-  "tickers_history_refreshed": [
-    "CSAG.CA"
+  "new_rows_added": 66,
+  "tickers_history_refreshed": [],
+  "tickers_without_new_data": [
+    "EMFD.CA"
   ],
-  "tickers_without_new_data": [],
   "stale_tickers": {},
   "news_ok": false,
   "news_failed_parts": [
-    "Vol_egypt_economy",
-    "Tone_egypt_economy",
-    "Vol_egyptian_pound",
-    "Tone_egyptian_pound",
-    "Vol_global_events",
-    "Tone_global_events"
+    "Tone_egyptian_pound"
   ],
   "news_days_repaired": 0,
-  "news_days_carried_forward": 13,
+  "news_days_carried_forward": 14,
   "news_latest_carried_forward": true
 }
