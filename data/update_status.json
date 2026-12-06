@@ -1,19 +1,21 @@
 {
-  "updated_at_cairo": "2026-12-03 18:15",
-  "data_last_date": "2026-12-02",
-  "rows": 97629,
+  "updated_at_cairo": "2026-12-06 23:37",
+  "data_last_date": "2026-12-03",
+  "rows": 97697,
   "tickers": 67,
-  "new_rows_added": 66,
+  "new_rows_added": 68,
   "tickers_history_refreshed": [],
-  "tickers_without_new_data": [
-    "EMFD.CA"
-  ],
+  "tickers_without_new_data": [],
   "stale_tickers": {},
   "news_ok": false,
   "news_failed_parts": [
-    "Tone_egyptian_pound"
+    "Tone_egypt_economy",
+    "Vol_egyptian_pound",
+    "Tone_egyptian_pound",
+    "Vol_global_events",
+    "Tone_global_events"
   ],
   "news_days_repaired": 0,
-  "news_days_carried_forward": 14,
+  "news_days_carried_forward": 15,
   "news_latest_carried_forward": true
 }

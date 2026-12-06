@@ -50,15 +50,14 @@
     0.377,
     0.907
   ],
-  "asof": "2026-12-02",
-  "stocks_scored": 64,
+  "asof": "2026-12-03",
+  "stocks_scored": 65,
   "excluded": {
-    "DEIN.CA": "no trading volume in the last 10 days (price is flat)",
-    "EMFD.CA": "stopped trading (last row 2026-12-01)",
+    "DEIN.CA": "indicators undefined on the last day",
     "ORAS.CA": "no trading volume in the last 10 days (price is flat)"
   },
-  "market_avg_score_today": 0.63,
+  "market_avg_score_today": 0.677,
   "market_score_above_test_range": false,
   "model_trained_until": "2026-11-17",
-  "generated_at": "2026-12-03 18:56"
+  "generated_at": "2026-12-07 00:18"
 }
