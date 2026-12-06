@@ -2,10 +2,8 @@ name: Daily EGX update
 
 on:
   schedule:
-    # 14:00 UTC = 4:00 م (شتاء) / 5:00 م (صيف) بتوقيت القاهرة: بعد إغلاق البورصة بكتير.
-    # الأحد (0) لـ الخميس (4). GitHub ممكن يتأخر 15-60 دقيقة، عادي.
-    - cron: "0 14 * * 0-4"
-  workflow_dispatch:        # زرار "Run workflow" للتشغيل اليدوي
+    - cron: '0 14,20 * * 0-4'
+  workflow_dispatch:       # زرار "Run workflow" للتشغيل اليدوي
 
 permissions:
   contents: write           # عشان الـ workflow يعمل commit للداتا
