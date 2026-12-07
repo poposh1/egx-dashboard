@@ -1,17 +1,20 @@
 {
-  "updated_at_cairo": "2026-12-07 01:13",
-  "data_last_date": "2026-12-03",
-  "rows": 97697,
+  "updated_at_cairo": "2026-12-07 17:36",
+  "data_last_date": "2026-12-06",
+  "rows": 97764,
   "tickers": 67,
-  "new_rows_added": 0,
+  "new_rows_added": 67,
   "tickers_history_refreshed": [],
-  "tickers_without_new_data": [
-    "SAUD.CA"
-  ],
+  "tickers_without_new_data": [],
   "stale_tickers": {},
-  "news_ok": true,
-  "news_failed_parts": [],
-  "news_days_repaired": 5,
-  "news_days_carried_forward": 10,
-  "news_latest_carried_forward": false
+  "news_ok": false,
+  "news_failed_parts": [
+    "Vol_egypt_economy",
+    "Tone_egyptian_pound",
+    "Vol_global_events",
+    "Tone_global_events"
+  ],
+  "news_days_repaired": 0,
+  "news_days_carried_forward": 11,
+  "news_latest_carried_forward": true
 }
