@@ -1,15 +1,14 @@
 {
-  "updated_at_cairo": "2026-12-08 05:19",
-  "data_last_date": "2026-12-06",
-  "rows": 97764,
+  "updated_at_cairo": "2026-12-09 02:31",
+  "data_last_date": "2026-12-07",
+  "rows": 97831,
   "tickers": 67,
-  "new_rows_added": 0,
+  "new_rows_added": 67,
   "tickers_history_refreshed": [],
   "tickers_without_new_data": [],
   "stale_tickers": {},
   "news_ok": false,
   "news_failed_parts": [
-    "Vol_egypt_economy",
     "Tone_egypt_economy",
     "Vol_egyptian_pound",
     "Tone_egyptian_pound",
@@ -17,6 +16,6 @@
     "Tone_global_events"
   ],
   "news_days_repaired": 0,
-  "news_days_carried_forward": 11,
+  "news_days_carried_forward": 12,
   "news_latest_carried_forward": true
 }
