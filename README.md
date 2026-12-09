@@ -6,7 +6,7 @@ Built by team IONMONKS for the DEPI graduation project (December 2026).
 
 **This is an educational project. It is not investment advice.**
 
-Live app: _add the Streamlit Community Cloud link here once it is deployed._
+Live app: https://egx-dashboard-ixz8kcng99qhud7vgpqpgu.streamlit.app/
 
 ## What it does
 
