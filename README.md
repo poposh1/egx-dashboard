@@ -60,7 +60,6 @@ On Windows you can also double-click `open_dashboard.bat`.
 | `scripts/run_daily.py` | Runs the three steps in order. |
 | `.github/workflows/daily_update.yml` | The daily GitHub Actions job. |
 | `data/` | Datasets, predictions, history, model report and status files. |
-| `CHANGES.md` | Notes on recent changes (news fix and the "carried forward" warning). |
 
 ## Limitations
 
