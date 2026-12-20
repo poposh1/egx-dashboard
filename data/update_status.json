@@ -1,19 +1,17 @@
 {
-  "updated_at_cairo": "2026-12-18 01:19",
-  "data_last_date": "2026-12-16",
-  "rows": 98300,
+  "updated_at_cairo": "2026-12-20 20:08",
+  "data_last_date": "2026-12-17",
+  "rows": 98367,
   "tickers": 67,
-  "new_rows_added": 0,
+  "new_rows_added": 67,
   "tickers_history_refreshed": [],
   "tickers_without_new_data": [],
   "stale_tickers": {},
   "news_ok": false,
   "news_failed_parts": [
-    "Tone_egyptian_pound",
-    "Vol_global_events",
-    "Tone_global_events"
+    "Tone_egyptian_pound"
   ],
   "news_days_repaired": 0,
-  "news_days_carried_forward": 12,
+  "news_days_carried_forward": 13,
   "news_latest_carried_forward": true
 }
