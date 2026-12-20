@@ -1,15 +1,19 @@
 {
-  "updated_at_cairo": "2026-12-20 20:08",
+  "updated_at_cairo": "2026-12-21 01:01",
   "data_last_date": "2026-12-17",
   "rows": 98367,
   "tickers": 67,
-  "new_rows_added": 67,
+  "new_rows_added": 0,
   "tickers_history_refreshed": [],
-  "tickers_without_new_data": [],
+  "tickers_without_new_data": [
+    "BTFH.CA"
+  ],
   "stale_tickers": {},
   "news_ok": false,
   "news_failed_parts": [
-    "Tone_egyptian_pound"
+    "Vol_egyptian_pound",
+    "Vol_global_events",
+    "Tone_global_events"
   ],
   "news_days_repaired": 0,
   "news_days_carried_forward": 13,
