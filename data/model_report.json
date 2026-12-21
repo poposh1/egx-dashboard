@@ -1,62 +1,62 @@
 {
   "test_period": [
-    "2025-12-15",
-    "2026-11-30"
+    "2025-12-21",
+    "2026-12-06"
   ],
-  "rows": 15090,
-  "auc_strong_moves": 0.5464,
-  "market_avg_10d_return": 1.27,
+  "rows": 15094,
+  "auc_strong_moves": 0.5368,
+  "market_avg_10d_return": 1.11,
   "ratings": [
     {
       "rating": "Very Strong",
-      "n": 3031,
-      "avg_10d_return": 1.8,
-      "excess_vs_market": 0.52,
-      "pct_up": 54.9
+      "n": 3035,
+      "avg_10d_return": 1.52,
+      "excess_vs_market": 0.39,
+      "pct_up": 53.4
     },
     {
       "rating": "Strong",
       "n": 3016,
-      "avg_10d_return": 1.56,
-      "excess_vs_market": 0.3,
-      "pct_up": 53.2
+      "avg_10d_return": 1.51,
+      "excess_vs_market": 0.4,
+      "pct_up": 52.7
     },
     {
       "rating": "Average",
       "n": 3016,
-      "avg_10d_return": 1.6,
-      "excess_vs_market": 0.34,
-      "pct_up": 53.8
+      "avg_10d_return": 1.33,
+      "excess_vs_market": 0.22,
+      "pct_up": 52.8
     },
     {
       "rating": "Weak",
       "n": 3016,
-      "avg_10d_return": 1.03,
-      "excess_vs_market": -0.23,
-      "pct_up": 53.5
+      "avg_10d_return": 1.19,
+      "excess_vs_market": 0.08,
+      "pct_up": 53.2
     },
     {
       "rating": "Very Weak",
       "n": 3011,
-      "avg_10d_return": 0.33,
-      "excess_vs_market": -0.94,
-      "pct_up": 48.5
+      "avg_10d_return": 0.02,
+      "excess_vs_market": -1.09,
+      "pct_up": 47.0
     }
   ],
-  "top10_daily_avg_return": 1.87,
-  "bottom10_daily_avg_return": 0.22,
-  "rank_ic": 0.073,
+  "top10_daily_avg_return": 1.54,
+  "bottom10_daily_avg_return": 0.02,
+  "rank_ic": 0.077,
   "daily_avg_score_range_in_test": [
-    0.372,
-    0.907
+    0.378,
+    0.906
   ],
-  "asof": "2026-12-17",
+  "asof": "2026-12-20",
   "stocks_scored": 66,
   "excluded": {
     "ORAS.CA": "no trading volume in the last 10 days (price is flat)"
   },
-  "market_avg_score_today": 0.602,
+  "market_avg_score_today": 0.555,
   "market_score_above_test_range": false,
-  "model_trained_until": "2026-11-30",
-  "generated_at": "2026-12-21 01:43"
+  "model_trained_until": "2026-12-06",
+  "generated_at": "2026-12-22 00:36"
 }
