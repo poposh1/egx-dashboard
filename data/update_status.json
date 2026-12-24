@@ -1,11 +1,13 @@
 {
-  "updated_at_cairo": "2026-12-23 21:46",
+  "updated_at_cairo": "2026-12-24 01:57",
   "data_last_date": "2026-12-22",
   "rows": 98568,
   "tickers": 67,
-  "new_rows_added": 67,
+  "new_rows_added": 0,
   "tickers_history_refreshed": [],
-  "tickers_without_new_data": [],
+  "tickers_without_new_data": [
+    "AMOC.CA"
+  ],
   "stale_tickers": {},
   "news_ok": false,
   "news_failed_parts": [
