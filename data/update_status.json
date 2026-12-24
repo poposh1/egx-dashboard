@@ -1,24 +1,15 @@
 {
-  "updated_at_cairo": "2026-12-24 01:57",
-  "data_last_date": "2026-12-22",
-  "rows": 98568,
+  "updated_at_cairo": "2026-12-24 21:45",
+  "data_last_date": "2026-12-23",
+  "rows": 98635,
   "tickers": 67,
-  "new_rows_added": 0,
+  "new_rows_added": 67,
   "tickers_history_refreshed": [],
-  "tickers_without_new_data": [
-    "AMOC.CA"
-  ],
+  "tickers_without_new_data": [],
   "stale_tickers": {},
-  "news_ok": false,
-  "news_failed_parts": [
-    "Vol_egypt_economy",
-    "Tone_egypt_economy",
-    "Vol_egyptian_pound",
-    "Tone_egyptian_pound",
-    "Vol_global_events",
-    "Tone_global_events"
-  ],
-  "news_days_repaired": 0,
-  "news_days_carried_forward": 16,
-  "news_latest_carried_forward": true
+  "news_ok": true,
+  "news_failed_parts": [],
+  "news_days_repaired": 4,
+  "news_days_carried_forward": 12,
+  "news_latest_carried_forward": false
 }
