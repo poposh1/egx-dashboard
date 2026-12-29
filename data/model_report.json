@@ -1,63 +1,63 @@
 {
   "test_period": [
-    "2025-12-21",
-    "2026-12-06"
+    "2025-12-25",
+    "2026-12-14"
   ],
-  "rows": 15094,
-  "auc_strong_moves": 0.5368,
-  "market_avg_10d_return": 1.11,
+  "rows": 15227,
+  "auc_strong_moves": 0.5233,
+  "market_avg_10d_return": 1.03,
   "ratings": [
     {
       "rating": "Very Strong",
-      "n": 3035,
+      "n": 3064,
       "avg_10d_return": 1.52,
-      "excess_vs_market": 0.39,
-      "pct_up": 53.4
+      "excess_vs_market": 0.47,
+      "pct_up": 53.1
     },
     {
       "rating": "Strong",
-      "n": 3016,
-      "avg_10d_return": 1.51,
-      "excess_vs_market": 0.4,
-      "pct_up": 52.7
+      "n": 3042,
+      "avg_10d_return": 1.41,
+      "excess_vs_market": 0.38,
+      "pct_up": 52.2
     },
     {
       "rating": "Average",
-      "n": 3016,
-      "avg_10d_return": 1.33,
+      "n": 3042,
+      "avg_10d_return": 1.25,
       "excess_vs_market": 0.22,
-      "pct_up": 52.8
+      "pct_up": 52.3
     },
     {
       "rating": "Weak",
-      "n": 3016,
-      "avg_10d_return": 1.19,
-      "excess_vs_market": 0.08,
-      "pct_up": 53.2
+      "n": 3042,
+      "avg_10d_return": 1.03,
+      "excess_vs_market": 0.01,
+      "pct_up": 52.2
     },
     {
       "rating": "Very Weak",
-      "n": 3011,
-      "avg_10d_return": 0.02,
+      "n": 3037,
+      "avg_10d_return": -0.06,
       "excess_vs_market": -1.09,
-      "pct_up": 47.0
+      "pct_up": 47.1
     }
   ],
-  "top10_daily_avg_return": 1.54,
-  "bottom10_daily_avg_return": 0.02,
-  "rank_ic": 0.077,
+  "top10_daily_avg_return": 1.55,
+  "bottom10_daily_avg_return": -0.06,
+  "rank_ic": 0.079,
   "daily_avg_score_range_in_test": [
-    0.378,
-    0.906
+    0.38,
+    0.908
   ],
-  "asof": "2026-12-27",
+  "asof": "2026-12-28",
   "stocks_scored": 65,
   "excluded": {
     "DEIN.CA": "indicators undefined on the last day",
     "ORAS.CA": "no trading volume in the last 10 days (price is flat)"
   },
-  "market_avg_score_today": 0.624,
+  "market_avg_score_today": 0.56,
   "market_score_above_test_range": false,
-  "model_trained_until": "2026-12-06",
-  "generated_at": "2026-12-29 01:58"
+  "model_trained_until": "2026-12-14",
+  "generated_at": "2026-12-29 23:43"
 }
