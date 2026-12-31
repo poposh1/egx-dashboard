@@ -1,21 +1,19 @@
 {
-  "updated_at_cairo": "2026-12-29 23:02",
-  "data_last_date": "2026-12-28",
-  "rows": 98836,
+  "updated_at_cairo": "2026-12-31 01:44",
+  "data_last_date": "2026-12-29",
+  "rows": 98903,
   "tickers": 67,
   "new_rows_added": 67,
-  "tickers_history_refreshed": [
-    "SKPC.CA"
-  ],
+  "tickers_history_refreshed": [],
   "tickers_without_new_data": [],
   "stale_tickers": {},
   "news_ok": false,
   "news_failed_parts": [
-    "Vol_egypt_economy",
+    "Tone_egyptian_pound",
     "Vol_global_events",
     "Tone_global_events"
   ],
   "news_days_repaired": 0,
-  "news_days_carried_forward": 13,
+  "news_days_carried_forward": 14,
   "news_latest_carried_forward": true
 }

@@ -50,14 +50,14 @@
     0.38,
     0.908
   ],
-  "asof": "2026-12-28",
+  "asof": "2026-12-29",
   "stocks_scored": 65,
   "excluded": {
     "DEIN.CA": "indicators undefined on the last day",
     "ORAS.CA": "no trading volume in the last 10 days (price is flat)"
   },
-  "market_avg_score_today": 0.56,
+  "market_avg_score_today": 0.495,
   "market_score_above_test_range": false,
   "model_trained_until": "2026-12-14",
-  "generated_at": "2026-12-29 23:43"
+  "generated_at": "2026-12-31 02:25"
 }
